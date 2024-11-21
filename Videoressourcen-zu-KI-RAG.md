@@ -11,5 +11,6 @@
 * 50 Minuten, ausführliche Demo mit Coding. Erklärt Basics 
 
 [RAG und lokale LLMs - Eigenen Datenquellen für lokale KI-Chatbots](https://www.youtube.com/watch?v=0I63RKUkFAo)
+
 [Lokaler KI-Chatbot für deine Dokumente mit Open WebUI](https://www.youtube.com/watch?v=PHPS10sruwQ)
 * kurze und knappe Vorstellung von OpenWebUI, womit man lokal eine Vektordatenbank aufbauen und mit unterschiedlichen KI-Modellen bearbeiten kann.
