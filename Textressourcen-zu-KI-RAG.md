@@ -1,2 +1,0 @@
-Links
-Kurze Erklärung
